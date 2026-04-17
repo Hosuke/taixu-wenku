@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第六編·法相唯識學
 chapter: 法相唯識學
-compiled: false
+compiled: true
+compiled_at: '2026-04-17T14:28:05.040094+00:00'
 extent: 6卷
 ingested_at: '2026-04-17T13:10:18.124151+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml

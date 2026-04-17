@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第十一編·宗依論
 chapter: 宗依論
-compiled: false
+compiled: true
+compiled_at: '2026-04-17T14:27:02.117458+00:00'
 extent: 1卷
 ingested_at: '2026-04-17T13:10:28.334086+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX18/TX18n0011.xml

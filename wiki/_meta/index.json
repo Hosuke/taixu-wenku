@@ -1,0 +1,827 @@
+[
+  {
+    "slug": "三乘",
+    "title": "三乘",
+    "summary": "聲聞乘、獨覺乘、菩薩乘，同得出世間轉依，而法身唯大乘佛果所證，二乘所得名解脫身。",
+    "tags": [
+      "三乘",
+      "聲聞",
+      "獨覺",
+      "菩薩",
+      "佛果",
+      "轉依"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "三增上學",
+    "title": "三增上學",
+    "summary": "戒定慧三者，為修行之三增上學，由之行可證無上正遍覺。",
+    "tags": [
+      "佛教",
+      "修行",
+      "戒定慧"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "二周說法",
+    "title": "二周說法",
+    "summary": "正宗分中第二番說法，以喻化令中根聲聞領悟一乘。",
+    "tags": [],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "五乘共學",
+    "title": "五乘共學",
+    "summary": "因緣所生法一章，統明五乘共同之學理基盤。",
+    "tags": [
+      "佛學",
+      "五乘"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "五分法",
+    "title": "五分法",
+    "summary": "聲聞獨覺所得之無漏功德，戒定慧為因，解脫與解脫知見為果，合五為身。",
+    "tags": [
+      "五分法",
+      "聲聞",
+      "獨覺",
+      "解脫身",
+      "無漏"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "佛學概論",
+    "title": "佛學概論",
+    "summary": "太虛大師所述佛教概說，分學史、學理二部，結構嚴密。",
+    "tags": [
+      "太虛大師",
+      "佛學",
+      "概論"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "佛學與學佛",
+    "title": "佛學與學佛",
+    "summary": "學佛者實踐修行，佛學者精密學理，二者非二，學佛必先究明佛學之真理。",
+    "tags": [
+      "佛學",
+      "修行"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "佛滅後結集",
+    "title": "佛滅後結集",
+    "summary": "佛滅度後，弟子結集法藏，傳說非一，或分二藏三藏四藏五藏。",
+    "tags": [
+      "佛教",
+      "經典",
+      "結集"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "佛華嚴經",
+    "title": "佛華嚴經",
+    "summary": "詳寫釋尊成正覺時自證境界之經典。",
+    "tags": [
+      "佛經",
+      "華嚴",
+      "釋迦牟尼"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "依法不依人",
+    "title": "依法不依人",
+    "summary": "佛所說法由語言文字入，終須離語言文字而證，故經云法尚應舍，何況非法。",
+    "tags": [
+      "四依",
+      "佛教方法論",
+      "文字般若",
+      "修行指南"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "初周說法",
+    "title": "初周說法",
+    "summary": "法華正宗分中，初對聲聞眾說法，令得授記。",
+    "tags": [
+      "法華經",
+      "三周說法",
+      "聲聞",
+      "授記"
+    ],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "化身",
+    "title": "化身",
+    "summary": "如來乘本願力現種種身，說種種法，度化眾生之事，即來而如，用而常寂。",
+    "tags": [
+      "化身",
+      "三身",
+      "如來",
+      "方便",
+      "度眾"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "印度佛教背景",
+    "title": "印度佛教背景",
+    "summary": "釋尊生於印度，值婆羅門教極盛、種姓制度森嚴之時，另有耆那教等異學並起。",
+    "tags": [
+      "印度",
+      "佛教",
+      "歷史"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "名句文身",
+    "title": "名句文身",
+    "summary": "多名多名句多文之積聚，佛以音聲施設教法之所依也。",
+    "tags": [
+      "佛教",
+      "語言",
+      "教法"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "四相",
+    "title": "四相",
+    "summary": "我相、人相、眾生相、壽者相，妄想堅執之四種情見也。",
+    "tags": [
+      "我法二執",
+      "佛教哲學",
+      "妄想分別"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "因緣所生法",
+    "title": "因緣所生法",
+    "summary": "萬法皆由眾緣湊合而生，無實體故自性空，此佛教義理之根本出发点。",
+    "tags": [
+      "佛教",
+      "緣起",
+      "義理"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "學史",
+    "title": "學史",
+    "summary": "記佛教流布之蹟跡，釋尊略傳而外，分述印度、中國及各地之佛學源流。",
+    "tags": [
+      "佛學",
+      "歷史"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "學理",
+    "title": "學理",
+    "summary": "閘佛教義理之精微，由五乘共學而至大乘不共學，層累而上。",
+    "tags": [
+      "佛學",
+      "義理"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "序分",
+    "title": "序分",
+    "summary": "經文之開端，敘說說法時節因緣及大眾集會之相。",
+    "tags": [
+      "法華經",
+      "經文結構",
+      "序說"
+    ],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "念佛",
+    "title": "念佛",
+    "summary": "以佛果境界為境，心專注不忘，念念與佛相應，分持名、觀像、觀德、實相四種。",
+    "tags": [
+      "念佛",
+      "淨土",
+      "修行",
+      "佛果",
+      "心念"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "悉達多",
+    "title": "悉達多",
+    "summary": "釋尊在家時之姓名，義云「財成」或「義成」。",
+    "tags": [
+      "佛",
+      "釋迦牟尼",
+      "人名"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "教理行果",
+    "title": "教理行果",
+    "summary": "佛法分為教、理、行、果四法，闡從聞法至證果之全歷程。",
+    "tags": [
+      "佛法",
+      "教理行果"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "權實三根得記",
+    "title": "權實三根得記",
+    "summary": "權說實說之分，三機得記之別，顯法華一乘之玄義。",
+    "tags": [
+      "法華經",
+      "權實",
+      "三根",
+      "授記",
+      "一乘"
+    ],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "正宗分",
+    "title": "正宗分",
+    "summary": "經文之主體，正顯一乘之法，令三根得記。",
+    "tags": [
+      "法華經",
+      "經文結構",
+      "正宗"
+    ],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "法華講演錄",
+    "title": "法華講演錄",
+    "summary": "太虛大師釋《妙法蓮華經》之講義，分序經題、明綱宗、釋經文三大端。",
+    "tags": [
+      "太虛大師",
+      "法華經",
+      "佛教義疏",
+      "演講錄"
+    ],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "法身",
+    "title": "法身",
+    "summary": "如來所證法性功德之身，以轉依成滿為相，無戲論、無所為，故不可思議。",
+    "tags": [
+      "法身",
+      "三身",
+      "轉依",
+      "佛果",
+      "解深密經"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "無上正遍覺",
+    "title": "無上正遍覺",
+    "summary": "佛所證之究竟覺悟，無一剎那間不徹上徹下徹內徹外完全明了覺知。",
+    "tags": [
+      "佛",
+      "覺悟",
+      "佛教"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "無住相布施",
+    "title": "無住相布施",
+    "summary": "不住於法而行布施，契應周遍法界之智體，發生無量福德。",
+    "tags": [
+      "布施",
+      "六度",
+      "般若",
+      "修行法門"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "現實",
+    "title": "現實",
+    "summary": "現實者，宇宙之別名，法界之異稱，變現事實之總相也。",
+    "tags": [
+      "太虛大師",
+      "佛教哲學",
+      "現實主義",
+      "宇宙論",
+      "法界"
+    ],
+    "sources": [
+      {
+        "chapter": "宗依論",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第十一編　宗依論（上）",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX18/TX18n0011.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "現實主義",
+    "title": "現實主義",
+    "summary": "現實主義者，太虛大師所示之佛教根本立場，以現實為依止，無執無偏之謂也。",
+    "tags": [
+      "太虛大師",
+      "現實主義",
+      "佛教哲學",
+      "方法論"
+    ],
+    "sources": [
+      {
+        "chapter": "宗依論",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第十一編　宗依論（上）",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX18/TX18n0011.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "現實即宇宙",
+    "title": "現實即宇宙",
+    "summary": "宇宙者，現實之異名，有變有現、有事有實之謂也。",
+    "tags": [
+      "太虛大師",
+      "宇宙",
+      "現實",
+      "空間",
+      "時間"
+    ],
+    "sources": [
+      {
+        "chapter": "宗依論",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第十一編　宗依論（上）",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX18/TX18n0011.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "現實即法界",
+    "title": "現實即法界",
+    "summary": "法界者，諸法之總和與一一法之分函，現實之別稱也。",
+    "tags": [
+      "太虛大師",
+      "法界",
+      "法",
+      "現實",
+      "六相"
+    ],
+    "sources": [
+      {
+        "chapter": "宗依論",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第十一編　宗依論（上）",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX18/TX18n0011.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "示教解釋",
+    "title": "示教解釋",
+    "summary": "正宗分之要義，以十二義門闡發般若波羅蜜之體用，示修行之津途。",
+    "tags": [
+      "金剛經",
+      "義疏",
+      "說法方式",
+      "般若法門"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "解深密經如來成所作事品講錄",
+    "title": "解深密經如來成所作事品講錄",
+    "summary": "太虛大師於廬山大林寺釋解深密經如來成所作事品之記錄，廣明如來法身化身相、三藏聖教、本母行相及如來果德。",
+    "tags": [
+      "太虛大師",
+      "解深密經",
+      "如來成所作事品",
+      "法相唯識學",
+      "科判"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "解脫身",
+    "title": "解脫身",
+    "summary": "聲聞獨覺所證轉依，轉縛解脫，非如來法身，以五分法為體。",
+    "tags": [
+      "解脫身",
+      "聲聞",
+      "獨覺",
+      "轉依",
+      "五分法"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "讚請印允",
+    "title": "讚請印允",
+    "summary": "正宗分之發起，須菩提讚歎如來護念付囑，並請問降伏安住之法。",
+    "tags": [
+      "金剛經",
+      "序說",
+      "請法",
+      "佛教儀軌"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "轉依",
+    "title": "轉依",
+    "summary": "轉所依、轉所捨、轉所得，皆轉染成淨、轉迷成悟之義，成如來法身之相。",
+    "tags": [
+      "轉依",
+      "法身",
+      "唯識",
+      "佛果",
+      "解脫"
+    ],
+    "sources": [
+      {
+        "chapter": "法相唯識學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第六編　法相唯識學(第1卷-第6卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX07/TX07n0006.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "金剛般若",
+    "title": "金剛般若",
+    "summary": "堅固鋒利之智慧，能斷一切妄想，顯現法身本體。",
+    "tags": [
+      "般若",
+      "金剛",
+      "法性空慧",
+      "佛教哲學"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "金剛般若波羅蜜經義脈",
+    "title": "金剛般若波羅蜜經義脈",
+    "summary": "太虛大師依十二義門疏解《金剛經》全經脈絡之書。",
+    "tags": [
+      "太虛大師",
+      "金剛經",
+      "佛教義疏",
+      "法性空慧學"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "開示悟入",
+    "title": "開示悟入",
+    "summary": "佛出世之本意，令眾生開佛知見、示佛知見、悟佛知見、入佛知見。",
+    "tags": [
+      "法華經",
+      "一乘",
+      "佛知見",
+      "教義"
+    ],
+    "sources": [
+      {
+        "chapter": "法界圓覺學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第七編　法界圓覺學(第1卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "阿羅漢",
+    "title": "阿羅漢",
+    "summary": "佛弟子修行之聖果，聲聞乘之究竟果位。",
+    "tags": [
+      "佛教",
+      "聲聞",
+      "果位"
+    ],
+    "sources": [
+      {
+        "chapter": "佛法總學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第一編　佛法總學(第1卷-第26卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  },
+  {
+    "slug": "降伏其心",
+    "title": "降伏其心",
+    "summary": "觀妄心當體空寂，不起執著，分別心息，智性顯現。",
+    "tags": [
+      "修行法門",
+      "般若",
+      "心意識",
+      "金剛經"
+    ],
+    "sources": [
+      {
+        "chapter": "法性空慧學",
+        "plugin": "cbeta",
+        "title": "太虛大師全書．第五編　法性空慧學(第1卷-第8卷)",
+        "url": "https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml",
+        "work": "太虛大師全書"
+      }
+    ]
+  }
+]

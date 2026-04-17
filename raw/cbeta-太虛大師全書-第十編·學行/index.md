@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第十編·學行
 chapter: 學行
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 54卷
 ingested_at: '2026-04-17T13:10:27.967877+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX18/TX18n0010.xml

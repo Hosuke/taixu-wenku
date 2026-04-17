@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第八編·律釋
 chapter: 律釋
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 3卷
 ingested_at: '2026-04-17T13:10:25.471521+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX16/TX16n0008.xml

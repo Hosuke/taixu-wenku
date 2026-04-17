@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第七編·法界圓覺學
 chapter: 法界圓覺學
-compiled: false
+compiled: true
+compiled_at: '2026-04-17T13:57:26.113696+00:00'
 extent: 1卷
 ingested_at: '2026-04-17T13:10:20.747022+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX10/TX10n0007.xml

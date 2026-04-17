@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第九編·制議
 chapter: 制議
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 67卷
 ingested_at: '2026-04-17T13:10:26.450022+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX17/TX17n0009.xml

@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第十五編·時論
 chapter: 時論
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 71卷
 ingested_at: '2026-04-17T13:10:35.161646+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX24/TX24n0015.xml

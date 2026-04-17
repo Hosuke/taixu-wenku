@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第二十編·詩存
 chapter: 詩存
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 5卷
 ingested_at: '2026-04-17T13:10:42.315729+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX32/TX32n0020.xml

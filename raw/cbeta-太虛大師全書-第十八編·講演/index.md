@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第十八編·講演
 chapter: 講演
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 59卷
 ingested_at: '2026-04-17T13:10:37.927903+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX27/TX27n0018.xml

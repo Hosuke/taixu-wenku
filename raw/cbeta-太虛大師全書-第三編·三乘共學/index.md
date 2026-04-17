@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第三編·三乘共學
 chapter: 三乘共學
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 12卷
 ingested_at: '2026-04-17T13:10:14.622514+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX03/TX03n0003.xml

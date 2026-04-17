@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第四編·大乘通學
 chapter: 大乘通學
-compiled: false
+compiled: true
+defer_compile: "階二再議"
 extent: 5卷
 ingested_at: '2026-04-17T13:10:15.422339+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX04/TX04n0004.xml

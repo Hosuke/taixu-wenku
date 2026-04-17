@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第一編·佛法總學
 chapter: 佛法總學
-compiled: false
+compiled: true
+compiled_at: '2026-04-17T13:56:39.765989+00:00'
 extent: 26卷
 ingested_at: '2026-04-17T13:08:30.408081+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX01/TX01n0001.xml

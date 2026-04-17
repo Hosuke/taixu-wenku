@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第五編·法性空慧學
 chapter: 法性空慧學
-compiled: false
+compiled: true
+compiled_at: '2026-04-17T13:59:11.104926+00:00'
 extent: 8卷
 ingested_at: '2026-04-17T13:10:16.998267+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX06/TX06n0005.xml
