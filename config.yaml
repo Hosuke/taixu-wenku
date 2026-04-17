@@ -1,0 +1,40 @@
+# 斯文·釋 文庫之配——太虛所立，漢傳佛典之藏
+llm:
+  max_tokens: 16384
+
+paths:
+  raw: raw
+  wiki: wiki
+  concepts: wiki/concepts
+  outputs: wiki/outputs
+  meta: wiki/_meta
+
+compile:
+  batch_size: 10
+  backlinks: true
+  max_tokens: 16384
+  max_content_chars: 6000
+
+search:
+  port: 6666
+
+worker:
+  enabled: false
+
+lint:
+  web_search: false
+
+branding:
+  name: 太虛間
+  name_short: 釋
+  tagline: 漢傳佛典庫·太虛所立
+  language: wenyan
+  theme: liuli
+
+entities:
+  enabled: true
+
+sister_wiki:
+  enabled: true
+  url: https://siwen.ink
+  label: 斯文·儒道
