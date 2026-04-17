@@ -2,7 +2,8 @@
 author: 民國 釋太虛著
 bian: 第十二編·宗體論
 chapter: 宗體論
-compiled: false
+compiled: true
+compiled_at: '2026-04-17T14:29:02.871898+00:00'
 extent: 1卷
 ingested_at: '2026-04-17T13:10:30.145012+00:00'
 source: https://github.com/cbeta-org/xml-p5/blob/master/TX/TX20/TX20n0012.xml
