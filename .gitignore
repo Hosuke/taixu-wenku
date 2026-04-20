@@ -1,0 +1,9 @@
+# pipeline intermediates（產於運行時，非源）
+raw-wenguan/
+raw-wenguan-v2/
+
+# 運行快照/tmp 備
+*.tar.gz
+
+# macOS
+.DS_Store
