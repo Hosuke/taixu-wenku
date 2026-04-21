@@ -46,6 +46,7 @@ branding:
     label: 行跡
   - to: /health
     label: 校讎
+  canonical_origin: https://fo.siwen.ink
 entities:
   enabled: true
 sister_wiki:
